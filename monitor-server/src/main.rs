@@ -31,10 +31,15 @@ fn scheduler_interval() -> Option<u64> {
 
 #[tokio::main]
 async fn main() {
-    let index = if std::path::Path::new("index.html").exists() {
-        "index.html".to_string()
+    // 前端独立根目录 `web/`：后续加强时在此扩展静态资源，不动后端路由。
+    let index = if std::path::Path::new("web/index.html").exists() {
+        "web/index.html".to_string()
     } else {
-        registry::workspace_root().join("index.html").to_string_lossy().into_owned()
+        registry::workspace_root()
+            .join("web")
+            .join("index.html")
+            .to_string_lossy()
+            .into_owned()
     };
 
     if let Some(interval_sec) = scheduler_interval() {

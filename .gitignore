@@ -11,6 +11,10 @@ target/
 # Empty scratch dir
 /test/
 
+# Local-only design docs & original architecture draft
+/docs/
+/monitoring-design.html
+
 # Python bytecode
 __pycache__/
 *.py[cod]

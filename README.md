@@ -66,4 +66,4 @@ monitor-cli views list          # CLI 只读观测
 monitor-cli check               # 门禁体检
 ```
 
-详细契约与决策见 `docs/`：`architecture-decisions.md`（D1–D19）、`acceptance-criteria.md`（M0–M7）、`cli-contract.md`、`python-extensions.md`。
+前端独立放在 `web/` 目录，由 `monitor-server` 托管；后续增强只改 `web/`，后端 API 契约不变。
