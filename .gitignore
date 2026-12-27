@@ -1,0 +1,23 @@
+# Rust build artifacts (any crate)
+target/
+**/*.rs.bk
+
+# Runtime state (registry: results / audit logs / alerts / scheduler config)
+/data/
+
+# WorkBuddy workspace data & logs
+/.workbuddy/
+
+# Empty scratch dir
+/test/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

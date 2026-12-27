@@ -1,0 +1,3 @@
+[workspace]
+members = ["monitor-core", "monitor-server", "monitor-cli"]
+resolver = "2"

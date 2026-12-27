@@ -1,0 +1,8 @@
+[package]
+name = "monitor-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+arrow-array = "60.2.0"
+arrow-ipc = "60.2.0"

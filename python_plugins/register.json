@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "adapters": [
+    {
+      "name": "verdict-log-adapter",
+      "script": "adapters/verdict_log_adapter.py",
+      "source": "判责引擎日志",
+      "loaded": true
+    },
+    {
+      "name": "excel-verdict-adapter",
+      "script": "adapters/excel_verdict_adapter.py",
+      "source": "判责引擎CDC",
+      "loaded": true
+    },
+    {
+      "name": "excel-manual-adapter",
+      "script": "adapters/excel_manual_adapter.py",
+      "source": "人工认定CDC",
+      "loaded": true
+    }
+  ],
+  "rules": [
+    {
+      "name": "verdict-evaluator",
+      "script": "rules/verdict_rule.py",
+      "view": "current-verdict",
+      "loaded": true
+    },
+    {
+      "name": "excel-consistency-rule",
+      "script": "rules/excel_consistency_rule.py",
+      "view": "inconsistency",
+      "loaded": true
+    }
+  ]
+}
